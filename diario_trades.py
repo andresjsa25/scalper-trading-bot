@@ -23,7 +23,7 @@ RE_ORDEN = re.compile(
     r"\[ORDEN REAL ENVIADA\] (\S+) (\S+) (buy|sell) \S+ size=\S+ "
     r"entry~=(\S+) SL=(\S+) TP=\S+ -> orderId=(\d+)"
 )
-EPS = 1e-9
+EPS = 1e-7  # BingX redondea a 8 decimales: abrir 0,14 y cerrar en partes deja restos de 1e-8
 
 
 def parsear_log(lineas):
