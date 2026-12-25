@@ -1,0 +1,51 @@
+paso,salida,periodo,trades,R_medio,PF,PF_ic_bajo,PF_ic_alto,acierto_pct,stop_mediano_pct
+0. Código viejo,SL/TP,P1 nov-mar,164,0.473,1.794,1.203,2.642,50.61,0.665
+0. Código viejo,SL/TP,P2 mar-jun,183,0.565,2.017,1.421,2.877,53.552,0.657
+0. Código viejo,SL/TP,P3 jun-oct,244,0.681,2.318,1.672,3.251,57.377,0.622
+0. Código viejo,SL/TP,hasta 2-oct,591,0.588,2.067,1.69,2.529,54.315,0.654
+0. Código viejo,SL/TP,nuevo 3-oct a 24-dic,183,0.475,1.816,1.223,2.648,51.366,0.59
+1. + llenado desde la vela siguiente,SL/TP,P1 nov-mar,69,0.081,1.111,0.648,1.86,39.13,0.607
+1. + llenado desde la vela siguiente,SL/TP,P2 mar-jun,82,-0.032,0.958,0.564,1.558,35.366,0.705
+1. + llenado desde la vela siguiente,SL/TP,P3 jun-oct,109,0.227,1.33,0.873,2.086,44.037,0.692
+1. + llenado desde la vela siguiente,SL/TP,hasta 2-oct,260,0.106,1.147,0.872,1.511,40.0,0.69
+1. + llenado desde la vela siguiente,SL/TP,nuevo 3-oct a 24-dic,77,-0.16,0.805,0.484,1.241,32.468,0.559
+2. + EMA10/T-Theory de la vela anterior,SL/TP,P1 nov-mar,118,-0.158,0.808,0.515,1.238,32.203,0.557
+2. + EMA10/T-Theory de la vela anterior,SL/TP,P2 mar-jun,127,-0.094,0.882,0.604,1.246,33.858,0.625
+2. + EMA10/T-Theory de la vela anterior,SL/TP,P3 jun-oct,156,-0.021,0.973,0.668,1.381,36.538,0.652
+2. + EMA10/T-Theory de la vela anterior,SL/TP,hasta 2-oct,401,-0.084,0.894,0.717,1.107,34.414,0.614
+2. + EMA10/T-Theory de la vela anterior,SL/TP,nuevo 3-oct a 24-dic,109,-0.362,0.6,0.377,0.889,26.606,0.552
+3. + barrido usado al cierre de 1h,SL/TP,P1 nov-mar,124,-0.126,0.845,0.525,1.277,33.065,0.571
+3. + barrido usado al cierre de 1h,SL/TP,P2 mar-jun,128,-0.078,0.902,0.62,1.268,34.375,0.622
+3. + barrido usado al cierre de 1h,SL/TP,P3 jun-oct,158,-0.038,0.952,0.654,1.357,36.076,0.635
+3. + barrido usado al cierre de 1h,SL/TP,hasta 2-oct,410,-0.077,0.903,0.718,1.116,34.634,0.613
+3. + barrido usado al cierre de 1h,SL/TP,nuevo 3-oct a 24-dic,113,-0.331,0.629,0.395,0.943,27.434,0.559
+4. + swings y percentil en línea,SL/TP,P1 nov-mar,194,-0.151,0.815,0.584,1.118,31.959,0.609
+4. + swings y percentil en línea,SL/TP,P2 mar-jun,249,-0.255,0.704,0.509,0.954,28.916,0.661
+4. + swings y percentil en línea,SL/TP,P3 jun-oct,252,-0.237,0.724,0.524,0.98,30.159,0.603
+4. + swings y percentil en línea,SL/TP,hasta 2-oct,695,-0.219,0.741,0.614,0.886,30.216,0.616
+4. + swings y percentil en línea,SL/TP,nuevo 3-oct a 24-dic,227,-0.368,0.591,0.415,0.822,25.991,0.565
+0. Código viejo,con vencimiento,P1 nov-mar,171,0.455,1.847,1.256,2.756,53.801,0.662
+0. Código viejo,con vencimiento,P2 mar-jun,187,0.656,2.491,1.744,3.68,61.497,0.657
+0. Código viejo,con vencimiento,P3 jun-oct,256,0.565,2.425,1.769,3.39,63.672,0.612
+0. Código viejo,con vencimiento,hasta 2-oct,614,0.562,2.252,1.826,2.765,60.261,0.65
+0. Código viejo,con vencimiento,nuevo 3-oct a 24-dic,184,0.559,2.154,1.417,3.231,57.609,0.591
+1. + llenado desde la vela siguiente,con vencimiento,P1 nov-mar,70,0.024,1.035,0.587,1.734,40.0,0.601
+1. + llenado desde la vela siguiente,con vencimiento,P2 mar-jun,83,-0.052,0.924,0.541,1.554,34.94,0.709
+1. + llenado desde la vela siguiente,con vencimiento,P3 jun-oct,113,0.19,1.348,0.844,2.102,51.327,0.692
+1. + llenado desde la vela siguiente,con vencimiento,hasta 2-oct,266,0.071,1.113,0.839,1.459,43.233,0.69
+1. + llenado desde la vela siguiente,con vencimiento,nuevo 3-oct a 24-dic,77,-0.109,0.856,0.51,1.339,37.662,0.559
+2. + EMA10/T-Theory de la vela anterior,con vencimiento,P1 nov-mar,120,-0.225,0.72,0.454,1.089,32.5,0.551
+2. + EMA10/T-Theory de la vela anterior,con vencimiento,P2 mar-jun,128,-0.084,0.883,0.598,1.262,35.156,0.637
+2. + EMA10/T-Theory de la vela anterior,con vencimiento,P3 jun-oct,161,-0.042,0.937,0.635,1.352,42.857,0.644
+2. + EMA10/T-Theory de la vela anterior,con vencimiento,hasta 2-oct,409,-0.109,0.849,0.674,1.069,37.408,0.612
+2. + EMA10/T-Theory de la vela anterior,con vencimiento,nuevo 3-oct a 24-dic,110,-0.325,0.62,0.398,0.916,30.0,0.552
+3. + barrido usado al cierre de 1h,con vencimiento,P1 nov-mar,126,-0.213,0.73,0.46,1.125,33.333,0.564
+3. + barrido usado al cierre de 1h,con vencimiento,P2 mar-jun,129,-0.084,0.883,0.593,1.266,35.659,0.623
+3. + barrido usado al cierre de 1h,con vencimiento,P3 jun-oct,163,-0.047,0.93,0.63,1.327,42.945,0.625
+3. + barrido usado al cierre de 1h,con vencimiento,hasta 2-oct,418,-0.108,0.849,0.669,1.048,37.799,0.609
+3. + barrido usado al cierre de 1h,con vencimiento,nuevo 3-oct a 24-dic,114,-0.312,0.63,0.411,0.935,30.702,0.555
+4. + swings y percentil en línea,con vencimiento,P1 nov-mar,197,-0.235,0.697,0.492,0.959,32.487,0.607
+4. + swings y percentil en línea,con vencimiento,P2 mar-jun,257,-0.258,0.667,0.48,0.911,31.907,0.659
+4. + swings y percentil en línea,con vencimiento,P3 jun-oct,265,-0.253,0.655,0.475,0.882,34.34,0.602
+4. + swings y percentil en línea,con vencimiento,hasta 2-oct,719,-0.25,0.671,0.553,0.809,32.962,0.616
+4. + swings y percentil en línea,con vencimiento,nuevo 3-oct a 24-dic,237,-0.378,0.557,0.402,0.763,27.848,0.565
